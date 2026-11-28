@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Breltz Bags | Business Overview</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#F6F5F1;--card:#fff;--ink:#23262B;--mut:#6B7075;--line:#E7E5DE;--sage:#6F9475;--sd:#4A7152;--sl:#E6EEE5;--bad:#B5533C;--bl:#F6E6E1;--amb:#B07C1F;--al:#F7EBD2;--sh:0 1px 2px rgba(35,38,43,.04),0 6px 18px rgba(35,38,43,.04);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171A18;--soft:#171A18;--card:#1F2321;--ink:#EDEFEA;--mut:#9AA29C;--line:#2F3632;--sage:#8DB394;--sd:#9CC4A3;--sl:#27352B;--bad:#E08A72;--bl:#3A2722;--amb:#E0B25A;--al:#3A3122;--sh:none;color-scheme:dark}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Figtree,system-ui,sans-serif}
+.wrap{max-width:1360px;margin:0 auto;padding:20px 24px 60px}
+h1,h2,h3{margin:0;font-weight:600}.serif{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.01em}
+header{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;padding:6px 0 18px}
+header h1{font-size:26px}header h1 span{color:var(--mut);font-weight:400}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn,select,input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;transition:border-color .15s,background .15s}
+.btn:hover,select:hover{border-color:var(--sage)}.btn.pri{background:var(--sd);color:#fff;border-color:var(--sd)}
+:root:not([data-theme="light"]) .btn.pri{color:#10231A}
+.btn:focus-visible,select:focus-visible,.hit:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
+.demo{background:var(--al);color:var(--amb);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}
+.mut{color:var(--mut)}.sm{font-size:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:18px}
+section{margin-top:30px}section>h2{font-size:20px;margin-bottom:4px}section>p{margin:0 0 14px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(min-width:1180px){.kpis{grid-template-columns:repeat(6,1fr)}}
+.kpi{position:relative;cursor:pointer;text-align:left;padding:16px;transition:transform .15s,border-color .15s}
+.kpi:hover{border-color:var(--sage);transform:translateY(-2px)}
+.kpi .v{font-size:28px;margin:6px 0 2px}.kpi .l{font-weight:500;color:var(--mut);font-size:13px}
+.tipbox{position:absolute;left:8px;right:8px;top:calc(100% - 4px);z-index:5;background:var(--ink);color:var(--bg);border-radius:10px;padding:10px 12px;font-size:12px;opacity:0;pointer-events:none;transform:translateY(4px);transition:.15s}
+.kpi:hover .tipbox{opacity:1;transform:none}
+.dl{display:inline-flex;gap:4px;align-items:center;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}
+.dl.g{background:var(--sl);color:var(--sd)}.dl.b{background:var(--bl);color:var(--bad)}
+.two{display:grid;grid-template-columns:1fr;gap:14px}.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-weight:500;color:var(--mut);text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);font-size:12px;white-space:nowrap}
+.tbl td{padding:10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left}.tbl tr.row{cursor:pointer;transition:background .12s}.tbl tr.row:hover{background:var(--sl)}
+.tbl tr.sel{background:var(--sl)}.tbl tr:last-child td{border-bottom:0}.scroll{overflow-x:auto}
+.stack{display:flex;height:46px;border-radius:12px;overflow:hidden;gap:3px}
+.seg{border:0;cursor:pointer;transition:flex .5s,filter .15s,opacity .15s;font:inherit;font-weight:600;color:#1d2a20;min-width:0}
+.seg:hover{filter:brightness(.94)}.seg.dim{opacity:.45}
+.plats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:14px}
+.pc{cursor:pointer;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);text-align:left;font:inherit;color:inherit;transition:.15s}
+.pc:hover,.pc.on{border-color:var(--sage);background:var(--sl)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13px}
+.chip.on{background:var(--sd);border-color:var(--sd);color:#fff}:root:not([data-theme="light"]) .chip.on{color:#10231A}
+.bar{height:8px;border-radius:6px;background:var(--line);overflow:hidden;min-width:60px}.bar>i{display:block;height:100%;background:var(--sage);border-radius:6px;transition:width .5s}
+.fun{display:grid;gap:6px}.fr{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center}
+.fb{height:44px;border-radius:10px;background:var(--sage);display:flex;align-items:center;padding:0 12px;color:#14231a;font-weight:600;transition:width .6s;white-space:nowrap}
+.gap{margin-left:122px;font-size:12px;color:var(--mut)}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:16px}.out>div{border-radius:12px;padding:12px;background:var(--soft)}
+.pill{font-size:11px;font-weight:600;border-radius:999px;padding:2px 8px;background:var(--bl);color:var(--bad)}
+.shade{position:fixed;inset:0;background:rgba(20,24,22,.35);z-index:20;animation:fi .2s}.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100vw);background:var(--bg);z-index:21;overflow:auto;padding:22px;padding-top:calc(22px + env(safe-area-inset-top,0px));box-shadow:-10px 0 40px rgba(0,0,0,.15);animation:si .25s ease}
+@keyframes fi{from{opacity:0}}@keyframes si{from{transform:translateX(40px);opacity:0}}@keyframes sp{to{transform:rotate(360deg)}}
+.spin{display:inline-block;animation:sp .8s linear infinite}
+.busy{opacity:.4;pointer-events:none;transition:opacity .2s}.main{transition:opacity .25s}
+.topbar{position:fixed;left:0;right:0;top:0;height:3px;background:var(--sage);z-index:30;animation:ld .5s ease-out}@keyframes ld{from{transform:scaleX(0);transform-origin:left}}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.g2>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.empty{padding:20px;border:1px dashed var(--line);border-radius:12px;color:var(--mut);text-align:center}
+.pop{position:absolute;right:0;top:44px;z-index:6;display:flex;gap:8px;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:820px){.wrap{padding:14px}.fr{grid-template-columns:80px 1fr}.gap{margin-left:92px}}
+</style></head><body><div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.9/babel.min.js"></script>
+<script type="text/babel">
+const {useState,useMemo,useEffect}=React;
+/* ================= DATA LAYER: replace buildRows() with an API/DB response of the same shape =================
+ Row = one day x channel x product: {d,p,s,pr,o,rev,sh,dl,rto,rt,rn,sp,ss}
+ o orders placed | sh shipped (o - cancelled) | rto = shipped, returned undelivered | dl = shipped - rto
+ rt = customer-initiated returns (after delivery) | rn retained = dl - rt | sp ad spend | ss sessions (website only) */
+const DAYS=730,END=new Date();END.setHours(0,0,0,0);
+const dateOf=i=>{const d=new Date(END);d.setDate(d.getDate()-(DAYS-1-i));return d};
+const PLAT=[{id:'website',name:'Website',c:'#4A7152'},{id:'amazon',name:'Amazon',c:'#7FA586'},{id:'myntra',name:'Myntra',c:'#B6CBB7'},{id:'other',name:'Other',c:'#D8D3C4'}];
+const SRC=[
+{id:'meta',name:'Meta Ads',share:.28,rto:.15,ret:.09,conv:.016,cpo:420},{id:'google',name:'Google Ads',share:.17,rto:.09,ret:.07,conv:.024,cpo:310},
+{id:'organic',name:'Organic Search',share:.14,rto:.06,ret:.06,conv:.029,cpo:0},{id:'direct',name:'Direct',share:.12,rto:.05,ret:.05,conv:.042,cpo:0},
+{id:'influencer',name:'Influencers',share:.08,rto:.12,ret:.08,conv:.021,cpo:260},{id:'referral',name:'Referrals',share:.05,rto:.07,ret:.06,conv:.026,cpo:0},
+{id:'osrc',name:'Other',share:.03,rto:.08,ret:.07,conv:.018,cpo:0},{id:'unattr',name:'Unattributed',share:.13,rto:.09,ret:.07,conv:0,cpo:0}];
+const PRODS=[{n:'Commuter 28L Black',sh:.30,aov:2499,r:1},{n:'Commuter 28L Sage Green',sh:.22,aov:2499,r:.9},{n:'Commuter 28L Dusty Rose',sh:.14,aov:2499,r:2},{n:'Voyager 40L',sh:.18,aov:3799,r:1.1},{n:'Other products',sh:.16,aov:1799,r:1}];
+const CH=SRC.map(s=>({p:'website',s:s.id,share:.55*s.share,rto:s.rto,ret:s.ret,conv:s.conv,cpo:s.cpo,am:1}))
+ .concat([{p:'amazon',share:.25,rto:.07,ret:.10,am:.93},{p:'myntra',share:.12,rto:.11,ret:.19,am:.97},{p:'other',share:.08,rto:.08,ret:.09,am:.9}]);
+const KEYS=['o','rev','sh','dl','rto','rt','rn','sp','ss'];
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function buildRows(){const ROWS=[],DAILY=[];
+ for(let d=0;d<DAYS;d++){const r=rng(d*97+13),sr=x=>{const f=Math.floor(x);return f+(r()<x-f?1:0)};
+  const base=150*(1+d/1200)*(1+.1*Math.sin(d/7*6.283))*(.9+.2*r());const day={};KEYS.forEach(k=>day[k]=0);DAILY.push(day);
+  CH.forEach(c=>{const cn=.92+.16*r();let tot=0,first=null;
+   PRODS.forEach((p,pi)=>{const o=sr(base*c.share*p.sh*cn),sh=o-sr(o*.03),rto=sr(sh*c.rto),dl=sh-rto,rt=sr(dl*c.ret*p.r),
+    x={d,p:c.p,s:c.s||null,pr:pi,o,rev:Math.round(o*p.aov*c.am*(.97+.06*r())),sh,dl,rto,rt,rn:dl-rt,sp:0,ss:0};tot+=o;if(!first)first=x;ROWS.push(x)});
+   if(c.cpo)first.sp=Math.round(tot*c.cpo*(.9+.2*r()));if(c.conv)first.ss=Math.round(tot/c.conv*(.92+.16*r()));
+   ROWS.slice(-PRODS.length).forEach(x=>KEYS.forEach(k=>day[k]+=x[k]))})}
+ return{ROWS,DAILY}}
+const {ROWS,DAILY}=buildRows();
+/* ================= helpers ================= */
+const N=n=>n==null?'—':Math.round(n).toLocaleString('en-IN');
+const R=v=>v==null?'—':v>=1e7?'₹'+(v/1e7).toFixed(2)+' Cr':v>=1e5?'₹'+(v/1e5).toFixed(2)+' L':'₹'+Math.round(v).toLocaleString('en-IN');
+const P=(a,b)=>b?(100*a/b).toFixed(1)+'%':'—';
+const fD=d=>d.toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const idxOf=s=>Math.round((new Date(s+'T00:00:00')-END)/864e5)+DAYS-1;
+const agg=rows=>{const a={};KEYS.forEach(k=>a[k]=0);rows.forEach(x=>KEYS.forEach(k=>a[k]+=x[k]));return a};
+const LEN={7:7,30:30,90:90,180:183,365:365};
+const RANGES=[['7','Last 7 days'],['30','Last 30 days'],['90','Last 90 days'],['180','Last 6 months'],['365','Last 12 months'],['custom','Custom date range']];
+const pn=id=>PLAT.find(p=>p.id===id).name,sn=id=>SRC.find(s=>s.id===id).name;
+/* ================= small components ================= */
+const Delta=({c,p,inv})=>{if(p==null||!p)return null;const d=(c-p)/p*100,good=inv?d<0:d>0;return <span className={'dl '+(good?'g':'b')}>{d>0?'▲':'▼'} {Math.abs(d).toFixed(1)}%</span>};
+const Spark=({data,color='var(--sage)'})=>{const mx=Math.max(...data),mn=Math.min(...data),w=100,h=28;
+ const pts=data.map((v,i)=>[i/(data.length-1)*w,h-2-(mx===mn?.5:(v-mn)/(mx-mn))*(h-4)]);
+ return <svg viewBox="0 0 100 28" preserveAspectRatio="none" style={{width:'100%',height:28}}><path d={'M'+pts.map(p=>p.join(',')).join('L')+'L100,28L0,28Z'} fill={color} opacity=".12"/><path d={'M'+pts.map(p=>p.join(',')).join('L')} fill="none" stroke={color} strokeWidth="1.6" vectorEffect="non-scaling-stroke"/></svg>};
+const bucket=(arr,n)=>{const o=[],s=Math.ceil(arr.length/n);for(let i=0;i<arr.length;i+=s)o.push(arr.slice(i,i+s).reduce((a,b)=>a+b,0));return o};
+const series=(k,a,b)=>DAILY.slice(a,b+1).map(d=>d[k]);
+function Drawer({title,sub,onClose,children}){useEffect(()=>{const f=e=>e.key==='Escape'&&onClose();addEventListener('keydown',f);return()=>removeEventListener('keydown',f)},[]);
+ return <><div className="shade" onClick={onClose}/><aside className="drawer" role="dialog" aria-label={title}><div style={{display:'flex',justifyContent:'space-between',gap:10,marginBottom:16}}><div><h2 className="serif" style={{fontSize:24}}>{title}</h2><div className="mut">{sub}</div></div><button className="btn" onClick={onClose} aria-label="Close">✕</button></div>{children}</aside></>}
+const Stats=({m})=>{const items=[['Orders placed',N(m.o)],['Revenue',R(m.rev)],['Avg order value',R(m.o?m.rev/m.o:null)],['Delivered',N(m.dl)+' · '+P(m.dl,m.sh)+' of shipped'],['RTO',N(m.rto)+' · '+P(m.rto,m.sh)+' of shipped'],['Customer returns',N(m.rt)+' · '+P(m.rt,m.dl)+' of delivered'],['Retained',N(m.rn)+' · '+P(m.rn,m.o)+' of orders'],['Shipped',N(m.sh)+' · '+P(m.sh,m.o)+' of orders']];
+ return <div className="g2">{items.map(i=><div key={i[0]}><div className="mut sm">{i[0]}</div><div style={{fontWeight:600,fontSize:15,marginTop:2}}>{i[1]}</div></div>)}</div>};
+function Trend({a,b,from,to,metric}){const [h,setH]=useState(null);const len=to-from+1,n=len<=90?len:Math.ceil(len/7);
+ const cur=bucket(series(metric,from,to),n),prv=b?bucket(series(metric,from-len,from-1),n):null,mx=Math.max(...cur,...(prv||[0]))*1.1||1,W=1000,H=220;
+ const path=s=>'M'+s.map((v,i)=>(i/(s.length-1)*W)+','+(H-v/mx*H)).join('L');const f=metric==='rev'?R:N;
+ const mv=e=>{const r=e.currentTarget.getBoundingClientRect();setH(Math.max(0,Math.min(cur.length-1,Math.round((e.clientX-r.left)/r.width*(cur.length-1)))))};
+ const step=len/cur.length;return <div style={{position:'relative'}} onMouseMove={mv} onMouseLeave={()=>setH(null)}>
+ <svg viewBox={'0 0 '+W+' '+H} preserveAspectRatio="none" style={{width:'100%',height:220,display:'block'}}>{[.25,.5,.75].map(g=><line key={g} x1="0" x2={W} y1={H*g} y2={H*g} stroke="var(--line)" vectorEffect="non-scaling-stroke"/>)}
+ <path d={path(cur)+'L'+W+','+H+'L0,'+H+'Z'} fill="var(--sage)" opacity=".13"/>{prv&&<path d={path(prv)} fill="none" stroke="var(--mut)" strokeDasharray="5 5" strokeWidth="1.5" vectorEffect="non-scaling-stroke"/>}
+ <path d={path(cur)} fill="none" stroke="var(--sd)" strokeWidth="2.4" vectorEffect="non-scaling-stroke"/></svg>
+ {h!=null&&<><div style={{position:'absolute',top:0,bottom:22,left:(h/(cur.length-1)*100)+'%',borderLeft:'1px solid var(--sage)'}}/><div style={{position:'absolute',top:6,left:h>cur.length/2?'auto':(h/(cur.length-1)*100+2)+'%',right:h>cur.length/2?(100-h/(cur.length-1)*100+2)+'%':'auto',background:'var(--ink)',color:'var(--bg)',borderRadius:10,padding:'8px 10px',fontSize:12}}>
+ <div>{fD(dateOf(from+Math.round(h*step)))}{step>1?' week':''}</div><b>{f(cur[h])}</b>{prv&&<div style={{opacity:.7}}>Previous: {f(prv[h])}</div>}</div></>}
+ <div className="mut sm" style={{display:'flex',justifyContent:'space-between',marginTop:4}}><span>{fD(dateOf(from))}</span><span>{fD(dateOf(to))}</span></div></div>}
+/* ================= App ================= */
+function App(){
+ const [range,setRange]=useState('90'),[cust,setCust]=useState({a:iso(dateOf(DAYS-30)),b:iso(dateOf(DAYS-1))}),[cmp,setCmp]=useState(true),[busy,setBusy]=useState(true),[upd,setUpd]=useState(new Date());
+ const [drawer,setDrawer]=useState(null),[src,setSrc]=useState('meta'),[src2,setSrc2]=useState(''),[of,setOf]=useState({p:'all',s:'all'}),[tm,setTm]=useState('o'),[pop,setPop]=useState(false),[sort,setSort]=useState('o');
+ const {from,to}=useMemo(()=>{if(range==='custom'){let a=idxOf(cust.a),b=idxOf(cust.b);if(a>b)[a,b]=[b,a];return{from:Math.max(0,a),to:Math.min(DAYS-1,b)}}return{from:DAYS-LEN[range],to:DAYS-1}},[range,cust]);
+ const len=to-from+1,pf=from-len,hasPrev=cmp&&pf>=0;
+ const cur=useMemo(()=>ROWS.filter(r=>r.d>=from&&r.d<=to),[from,to]),prev=useMemo(()=>hasPrev?ROWS.filter(r=>r.d>=pf&&r.d<from):[],[from,to,hasPrev]);
+ useEffect(()=>{setBusy(true);const t=setTimeout(()=>setBusy(false),500);return()=>clearTimeout(t)},[range,cust.a,cust.b,cmp,upd,of.p,of.s,tm]);
+ const T=agg(cur),Tp=hasPrev?agg(prev):null,web=cur.filter(r=>r.p==='website'),webT=agg(web);
+ const by=(rows,f)=>{const m={};rows.forEach(r=>{(m[f(r)]=m[f(r)]||[]).push(r)});return m};
+ const byP=by(cur,r=>r.p),byPp=by(prev,r=>r.p),byS=by(web,r=>r.s),byS_p=by(prev.filter(r=>r.p==='website'),r=>r.s);
+ const PA=id=>agg(byP[id]||[]),SA=id=>agg(byS[id]||[]);
+ const attrib=webT.o-SA('unattr').o,sessTot=webT.ss;
+ const label=range==='custom'?fD(dateOf(from))+' – '+fD(dateOf(to)):RANGES.find(r=>r[0]===range)[1];
+ const outRows=cur.filter(r=>(of.p==='all'||r.p===of.p)&&(of.p!=='website'||of.s==='all'||r.s===of.s));const O=agg(outRows);
+ const cards=[
+ {k:'o',l:'Total Orders Placed',v:N(T.o),sub:'AOV '+R(T.rev/T.o),tip:'Unique orders created across all platforms in the period. Each order is counted once, cancelled orders included.',inv:0},
+ {k:'rev',l:'Total Revenue',v:R(T.rev),sub:'Gross value of orders placed',tip:'Gross value of orders placed, before RTO and returns. Not net revenue.',inv:0},
+ {k:'ss',l:'Website Sessions',v:N(webT.ss),sub:'≈ '+N(webT.ss*.78)+' unique visitors',tip:'Sessions are visits; visitors are unique people (shown as an estimate). Only website traffic with a known source is tracked. Marketplace traffic is unavailable.',inv:0},
+ {k:'dl',l:'Delivered Orders',v:N(T.dl),sub:P(T.dl,T.o)+' of orders placed',tip:'Orders delivered to the customer. Delivered = Shipped − RTO.',inv:0},
+ {k:'rto',l:'Total RTOs',v:N(T.rto),sub:P(T.rto,T.sh)+' of shipped',tip:'Return to origin: shipped orders that came back undelivered. Separate from customer returns.',inv:1},
+ {k:'rt',l:'Customer-Initiated Returns',v:N(T.rt),sub:P(T.rt,T.dl)+' of delivered',tip:'Orders the customer returned after delivery. Never includes RTOs.',inv:1}];
+ const prods=PRODS.map((p,i)=>{const rows=cur.filter(r=>r.pr===i);return{i,n:p.n,...agg(rows),rows}});const avgRet=T.rt/T.dl;
+ const exportCsv=()=>{const L=[];const add=(...a)=>L.push(a.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(','));
+  add('Breltz Bags - DEMO DATA (illustrative)');add('Period',fD(dateOf(from))+' to '+fD(dateOf(to)));L.push('');
+  add('Metric','Value','Previous period');[['Orders placed','o'],['Revenue (INR)','rev'],['Website sessions','ss'],['Delivered','dl'],['RTO','rto'],['Customer returns','rt']].forEach(m=>add(m[0],T[m[1]],Tp?Tp[m[1]]:'n/a'));L.push('');
+  const hd=['Name','Orders','Revenue','Shipped','Delivered','RTO','Customer returns','Retained','Ad spend','Sessions'];const row=(n,m)=>add(n,m.o,m.rev,m.sh,m.dl,m.rto,m.rt,m.rn,m.sp,m.ss);
+  add('Platforms');add(...hd);PLAT.forEach(p=>row(p.name,PA(p.id)));L.push('');add('Website traffic sources');add(...hd);SRC.forEach(s=>row(s.name,SA(s.id)));L.push('');
+  add('Products');add(...hd);prods.forEach(p=>row(p.n,p));L.push('');add('Order outcomes filter',of.p,of.s);add(...hd);row('Selection',O);
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\n')],{type:'text/csv'}));a.download='breltz-report-'+iso(dateOf(from))+'_'+iso(dateOf(to))+'.csv';a.click()};
+ const sources=SRC.map(s=>({...s,...SA(s.id)}));
+ const mrows=m=>[['Sessions',m.id==='unattr'?'Unavailable':N(m.ss)],['Share of website traffic',m.id==='unattr'?'—':P(m.ss,sessTot)],['Orders placed',N(m.o)],['Delivered',N(m.dl)+' ('+P(m.dl,m.o)+')'],['RTO',N(m.rto)+' ('+P(m.rto,m.sh)+' of shipped)'],['Customer returns',N(m.rt)+' ('+P(m.rt,m.dl)+' of delivered)'],['Retained',N(m.rn)+' ('+P(m.rn,m.o)+')'],['Revenue',R(m.rev)],['Ad spend',m.sp?R(m.sp):'No ad spend'],['Cost per order',m.sp?R(m.sp/m.o):'—'],['Cost per retained order',m.sp?R(m.sp/m.rn):'—']];
+ const sA=sources.find(s=>s.id===src),sB=sources.find(s=>s.id===src2);
+ const tipRates=(k)=>({o:null,rev:m=>'AOV '+R(m.rev/m.o),ss:null,dl:m=>P(m.dl,m.o)+' of orders',rto:m=>P(m.rto,m.sh)+' of shipped',rt:m=>P(m.rt,m.dl)+' of delivered'})[k];
+ return <div className="wrap">{busy&&<div className="topbar"/>}
+ <header><div><h1 className="serif">Breltz Bags <span>| Business Overview</span></h1><div className="mut sm" style={{marginTop:4}}><span className="demo">Demo data</span>&nbsp; Illustrative numbers, not actual Breltz results. Showing {label}{hasPrev?' vs previous '+len+' days':''}.</div></div>
+ <div className="tools" style={{position:'relative'}}><select aria-label="Date range" value={range} onChange={e=>{setRange(e.target.value);setPop(e.target.value==='custom')}}>{RANGES.map(r=><option key={r[0]} value={r[0]}>{r[1]}</option>)}</select>
+ {range==='custom'&&<button className="btn" onClick={()=>setPop(!pop)}>{fD(dateOf(from))} – {fD(dateOf(to))}</button>}
+ {pop&&range==='custom'&&<div className="pop"><label className="sm mut">Start<br/><input type="date" value={cust.a} min={iso(dateOf(0))} max={cust.b} onChange={e=>setCust({...cust,a:e.target.value||cust.a})}/></label><label className="sm mut">End<br/><input type="date" value={cust.b} min={cust.a} max={iso(dateOf(DAYS-1))} onChange={e=>setCust({...cust,b:e.target.value||cust.b})}/></label></div>}
+ <label className="btn" style={{display:'flex',gap:6,alignItems:'center'}}><input type="checkbox" checked={cmp} onChange={e=>setCmp(e.target.checked)}/>Compare to previous</label>
+ <span className="mut sm">Updated {upd.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'})}</span>
+ <button className="btn" onClick={()=>setUpd(new Date())}><span className={busy?'spin':''}>↻</span> Refresh</button><button className="btn pri" onClick={exportCsv}>Export CSV</button></div></header>
+ <div className={'main '+(busy?'busy':'')}>
+ {T.o===0?<div className="empty">No orders in this range. Pick a different date range.</div>:<>
+ <div className="kpis">{cards.map(c=><button key={c.k} className="card kpi hit" onClick={()=>setDrawer({t:'metric',k:c.k})}>
+  <div className="l">{c.l}</div><div className="v serif">{c.v}</div><div style={{display:'flex',gap:8,alignItems:'center',minHeight:22}}><Delta c={c.k==='ss'?webT.ss:T[c.k]} p={Tp?(c.k==='ss'?agg(prev.filter(r=>r.p==='website')).ss:Tp[c.k]):null} inv={c.inv}/><span className="mut sm">{c.sub}</span></div>
+  <div style={{marginTop:8}}><Spark data={bucket(series(c.k,from,to),Math.min(24,len))} color={c.inv?'var(--amb)':'var(--sage)'}/></div><div className="tipbox">{c.tip}<br/><u>Click for breakdown</u></div></button>)}</div>
+ <section><div className="card"><div style={{display:'flex',justifyContent:'space-between',flexWrap:'wrap',gap:10,marginBottom:10}}><h3>Trend</h3><div className="chips">{[['o','Orders'],['rev','Revenue'],['dl','Delivered']].map(m=><button key={m[0]} className={'chip '+(tm===m[0]?'on':'')} onClick={()=>setTm(m[0])}>{m[1]}</button>)}</div></div><Trend metric={tm} from={from} to={to} b={hasPrev}/>{hasPrev&&<div className="mut sm">Dashed line: previous equivalent period</div>}</div></section>
+ <section><h2>Where are our orders coming from?</h2><p>Select a platform to open its breakdown.</p><div className="card">
+  <div className="stack">{PLAT.map(p=>{const m=PA(p.id);return <button key={p.id} className="seg" style={{flex:m.o,background:p.c}} title={p.name+': '+N(m.o)+' orders'} onClick={()=>setDrawer({t:'plat',id:p.id})}>{m.o/T.o>.06?P(m.o,T.o):''}</button>})}</div>
+  <div className="plats">{PLAT.map(p=>{const m=PA(p.id);return <button key={p.id} className={'pc hit '+(drawer&&drawer.id===p.id?'on':'')} onClick={()=>setDrawer({t:'plat',id:p.id})}><div style={{fontWeight:600}}><span className="dot" style={{background:p.c}}/>{p.name}</div>
+   <div className="serif" style={{fontSize:24,margin:'6px 0'}}>{N(m.o)} <span className="mut sm" style={{fontFamily:'Figtree'}}>{P(m.o,T.o)} of orders</span></div>
+   <div className="sm mut">Revenue {R(m.rev)} ({P(m.rev,T.rev)})<br/>Avg order value {R(m.rev/m.o)}</div></button>})}</div></div></section>
+ <section><h2>Website Performance | Traffic Sources</h2><p>{N(webT.ss)} sessions · {N(webT.o)} orders. Select a source for its full journey.</p>
+  <div className="card"><div style={{display:'flex',gap:14,alignItems:'center',flexWrap:'wrap',marginBottom:12}}><b>Attribution coverage {P(attrib,webT.o)}</b><div className="bar" style={{width:180}}><i style={{width:P(attrib,webT.o)}}/></div><span className="mut sm">{N(SA('unattr').o)} orders have no source and stay in Unattributed.</span></div>
+  <div className="scroll"><table className="tbl"><thead><tr><th>Source</th><th>Sessions</th><th>% traffic</th><th>Orders</th><th>Conv.</th><th>Revenue</th><th>RTO</th><th>Returns</th><th>Retained</th><th>Cost / order</th><th>Cost / retained</th></tr></thead><tbody>
+  {sources.map(s=><tr key={s.id} tabIndex={0} className={'row '+(src===s.id?'sel':'')} onClick={()=>setSrc(s.id)} onKeyDown={e=>e.key==='Enter'&&setSrc(s.id)}><td><b>{s.name}</b></td><td>{s.id==='unattr'?<span className="mut">Unavailable</span>:N(s.ss)}</td><td>{s.id==='unattr'?'—':P(s.ss,sessTot)}</td><td>{N(s.o)}</td><td>{s.id==='unattr'?'—':P(s.o,s.ss)}</td><td>{R(s.rev)}</td><td>{N(s.rto)} <span className="mut sm">{P(s.rto,s.sh)}</span></td><td>{N(s.rt)} <span className="mut sm">{P(s.rt,s.dl)}</span></td><td>{N(s.rn)}</td><td>{s.sp?R(s.sp/s.o):'—'}</td><td>{s.sp?R(s.sp/s.rn):'—'}</td></tr>)}
+  <tr style={{fontWeight:600}}><td>Website total</td><td>{N(sessTot)}</td><td>—</td><td>{N(webT.o)}</td><td>—</td><td>{R(webT.rev)}</td><td>{N(webT.rto)}</td><td>{N(webT.rt)}</td><td>{N(webT.rn)}</td><td>{R(webT.sp/webT.o)}</td><td>{R(webT.sp/webT.rn)}</td></tr></tbody></table></div></div>
+  {sA&&<div className="card" style={{marginTop:12}}><div style={{display:'flex',gap:10,justifyContent:'space-between',flexWrap:'wrap',alignItems:'center'}}><div className="chips">{SRC.map(s=><button key={s.id} className={'chip '+(src===s.id?'on':'')} onClick={()=>setSrc(s.id)}>{s.name}</button>)}</div>
+   <label className="sm mut">Compare with <select value={src2} onChange={e=>setSrc2(e.target.value)}><option value="">None</option>{SRC.filter(s=>s.id!==src).map(s=><option key={s.id} value={s.id}>{s.name}</option>)}</select></label></div>
+   <table className="tbl" style={{marginTop:10}}><thead><tr><th>{sA.name}</th><th>{sA.name}</th>{sB&&<th>{sB.name}</th>}</tr></thead><tbody>{mrows(sA).map((r,i)=><tr key={r[0]}><td className="mut">{r[0]}</td><td><b>{r[1]}</b></td>{sB&&<td>{mrows(sB)[i][1]}</td>}</tr>)}</tbody></table>
+   {sA.id==='unattr'&&<div className="mut sm" style={{marginTop:8}}>Sessions and ad spend are unavailable for orders without a traffic source.</div>}</div>}</section>
+ <section id="outcomes"><h2>Order Outcomes</h2><p>What happened after orders were placed. RTO and customer returns are separate outcomes.</p><div className="card">
+  <div style={{display:'flex',gap:10,flexWrap:'wrap',justifyContent:'space-between',marginBottom:14}}><div className="chips">{[['all','All platforms'],...PLAT.map(p=>[p.id,p.name])].map(p=><button key={p[0]} className={'chip '+(of.p===p[0]?'on':'')} onClick={()=>setOf({p:p[0],s:'all'})}>{p[1]}</button>)}</div>
+  {of.p==='website'&&<select aria-label="Traffic source" value={of.s} onChange={e=>setOf({...of,s:e.target.value})}><option value="all">All sources</option>{SRC.map(s=><option key={s.id} value={s.id}>{s.name}</option>)}</select>}</div>
+  {O.o===0?<div className="empty">No orders for this selection.</div>:<>
+  <div className="fun">{[['Orders placed',O.o],['Shipped',O.sh],['Delivered',O.dl],['Retained',O.rn]].map((s,i,a)=><React.Fragment key={s[0]}>
+   <div className="fr"><span>{s[0]}</span><div className="fb" style={{width:Math.max(14,100*s[1]/O.o)+'%',opacity:1-i*.12}}>{N(s[1])}<span style={{fontWeight:400,marginLeft:8}}>{P(s[1],O.o)}</span></div></div>
+   {i<3&&<div className="gap">{['− '+N(O.o-O.sh)+' cancelled before shipping','− '+N(O.rto)+' RTO','− '+N(O.rt)+' customer-initiated returns'][i]}</div>}</React.Fragment>)}</div>
+  <div className="out"><div><div className="mut sm">RTO</div><b className="serif" style={{fontSize:22}}>{N(O.rto)}</b> <span className="mut">{P(O.rto,O.sh)} of shipped</span></div><div><div className="mut sm">Customer-initiated returns</div><b className="serif" style={{fontSize:22}}>{N(O.rt)}</b> <span className="mut">{P(O.rt,O.dl)} of delivered</span></div><div><div className="mut sm">Retained</div><b className="serif" style={{fontSize:22}}>{N(O.rn)}</b> <span className="mut">{P(O.rn,O.o)} of orders</span></div></div>
+  <h3 style={{margin:'20px 0 6px',fontSize:15}}>{of.p==='website'?'Outcomes by traffic source':of.p==='all'?'Outcomes by platform':'Outcomes by product'}</h3>
+  <div className="scroll"><table className="tbl"><thead><tr><th>{of.p==='website'?'Source':of.p==='all'?'Platform':'Product'}</th><th>Orders</th><th>RTO</th><th>RTO rate</th><th>Returns</th><th>Return rate</th><th>Retained</th></tr></thead><tbody>
+  {(of.p==='website'?SRC.map(s=>[s.name,agg(outRows.filter(r=>r.s===s.id)),()=>setOf({p:'website',s:s.id})]):of.p==='all'?PLAT.map(p=>[p.name,agg(outRows.filter(r=>r.p===p.id)),()=>setOf({p:p.id,s:'all'})]):PRODS.map((p,i)=>[p.n,agg(outRows.filter(r=>r.pr===i)),null])).map(r=><tr key={r[0]} className={r[2]?'row':''} onClick={r[2]||undefined}><td>{r[0]}</td><td>{N(r[1].o)}</td><td>{N(r[1].rto)}</td><td>{P(r[1].rto,r[1].sh)}</td><td>{N(r[1].rt)}</td><td>{P(r[1].rt,r[1].dl)}</td><td>{N(r[1].rn)}</td></tr>)}</tbody></table></div></>}</div></section>
+ <section><h2>Product Performance</h2><p>Return rates well above the business average are flagged. Select a product for its platform and source split.</p><div className="card scroll"><table className="tbl"><thead><tr><th>Product</th><th>Orders</th><th>Revenue</th><th>Returns</th><th>Return %</th><th>RTOs</th></tr></thead><tbody>
+  {prods.map(p=>{const hi=p.rt/p.dl>avgRet*1.3;return <tr key={p.i} tabIndex={0} className="row" onClick={()=>setDrawer({t:'prod',id:p.i})} onKeyDown={e=>e.key==='Enter'&&setDrawer({t:'prod',id:p.i})}><td><b>{p.n}</b> {hi&&<span className="pill">High returns</span>}</td><td>{N(p.o)}</td><td>{R(p.rev)}</td><td>{N(p.rt)}</td><td style={hi?{color:'var(--bad)',fontWeight:600}:null}>{P(p.rt,p.dl)}</td><td>{N(p.rto)}</td></tr>})}</tbody></table></div></section>
+ <p className="mut sm" style={{marginTop:28,maxWidth:760}}>Definitions: Orders placed = unique orders created, cancelled included. Revenue = gross order value. RTO = shipped but returned undelivered. Customer return = returned by the customer after delivery. Retained = delivered and not returned. Return % uses delivered orders; RTO % uses shipped orders.</p></>}</div>
+ {drawer&&drawer.t==='metric'&&(()=>{const c=cards.find(x=>x.k===drawer.k),k=drawer.k,rt=tipRates(k);return <Drawer title={c.l} sub={label} onClose={()=>setDrawer(null)}><div className="card"><div className="serif" style={{fontSize:34}}>{c.v}</div><Delta c={k==='ss'?webT.ss:T[k]} p={Tp?(k==='ss'?agg(prev.filter(r=>r.p==='website')).ss:Tp[k]):null} inv={c.inv}/><p className="mut">{c.tip}</p></div>
+   <h3 style={{margin:'18px 0 8px'}}>{k==='ss'?'By traffic source':'By platform'}</h3><div className="card"><table className="tbl"><thead><tr><th>{k==='ss'?'Source':'Platform'}</th><th>Value</th><th>Share</th><th>Rate</th></tr></thead><tbody>
+   {k==='ss'?<>{sources.filter(s=>s.id!=='unattr').map(s=><tr key={s.id}><td>{s.name}</td><td>{N(s.ss)}</td><td>{P(s.ss,sessTot)}</td><td>{P(s.o,s.ss)} conv.</td></tr>)}{['Amazon','Myntra','Other'].map(n=><tr key={n}><td>{n}</td><td className="mut">Unavailable</td><td>—</td><td>—</td></tr>)}</>
+   :PLAT.map(p=>{const m=PA(p.id);return <tr key={p.id}><td><span className="dot" style={{background:p.c}}/>{p.name}</td><td>{k==='rev'?R(m.rev):N(m[k])}</td><td>{P(m[k],T[k])}</td><td>{rt?rt(m):'—'}</td></tr>})}</tbody></table></div></Drawer>})()}
+ {drawer&&drawer.t==='plat'&&(()=>{const p=PLAT.find(x=>x.id===drawer.id),m=PA(p.id),rows=byP[p.id]||[];return <Drawer title={p.name} sub={P(m.o,T.o)+' of all orders · '+label} onClose={()=>setDrawer(null)}><Stats m={m}/>
+   {p.id==='website'?<><h3 style={{margin:'18px 0 8px'}}>Traffic sources</h3><div className="card"><table className="tbl"><thead><tr><th>Source</th><th>Orders</th><th>% of web</th><th>Retained</th></tr></thead><tbody>{sources.map(s=><tr key={s.id} className="row" onClick={()=>{setSrc(s.id);setDrawer(null);document.querySelector('section:nth-of-type(3)').scrollIntoView({behavior:'smooth'})}}><td>{s.name}</td><td>{N(s.o)}</td><td>{P(s.o,webT.o)}</td><td>{N(s.rn)}</td></tr>)}</tbody></table></div><div className="mut sm" style={{marginTop:6}}>Attribution coverage {P(attrib,webT.o)}. Click a source to compare it.</div></>
+   :<div className="empty" style={{marginTop:16}}>Visitor data and traffic-source attribution are unavailable for {p.name}. Order outcomes and products are shown below.</div>}
+   <h3 style={{margin:'18px 0 8px'}}>Top products</h3><div className="card"><table className="tbl"><thead><tr><th>Product</th><th>Orders</th><th>Return %</th></tr></thead><tbody>{PRODS.map((x,i)=>{const a=agg(rows.filter(r=>r.pr===i));return <tr key={i}><td>{x.n}</td><td>{N(a.o)}</td><td>{P(a.rt,a.dl)}</td></tr>})}</tbody></table></div>
+   <button className="btn pri" style={{marginTop:16}} onClick={()=>{setOf({p:p.id,s:'all'});setDrawer(null);setTimeout(()=>document.getElementById('outcomes').scrollIntoView({behavior:'smooth'}),50)}}>See {p.name} order outcomes</button></Drawer>})()}
+ {drawer&&drawer.t==='prod'&&(()=>{const p=prods[drawer.id];return <Drawer title={p.n} sub={label} onClose={()=>setDrawer(null)}><Stats m={p}/>
+   <h3 style={{margin:'18px 0 8px'}}>By platform</h3><div className="card"><table className="tbl"><thead><tr><th>Platform</th><th>Orders</th><th>Returns</th><th>Return %</th><th>RTO</th></tr></thead><tbody>{PLAT.map(x=>{const a=agg(p.rows.filter(r=>r.p===x.id));return <tr key={x.id}><td>{x.name}</td><td>{N(a.o)}</td><td>{N(a.rt)}</td><td>{P(a.rt,a.dl)}</td><td>{N(a.rto)}</td></tr>})}</tbody></table></div>
+   <h3 style={{margin:'18px 0 8px'}}>Website, by traffic source</h3><div className="card"><table className="tbl"><thead><tr><th>Source</th><th>Orders</th><th>Returns</th><th>Return %</th><th>RTO</th></tr></thead><tbody>{SRC.map(x=>{const a=agg(p.rows.filter(r=>r.s===x.id));return <tr key={x.id}><td>{x.name}</td><td>{N(a.o)}</td><td>{N(a.rt)}</td><td>{P(a.rt,a.dl)}</td><td>{N(a.rto)}</td></tr>})}</tbody></table></div></Drawer>})()}
+ </div>}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script></body></html>
